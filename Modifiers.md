@@ -1,6 +1,6 @@
 Here is a list of modifiers in the mod:
 
-* All Seeing Eye
+* [All Seeing Eye](https://github.com/BladeColdsteel/divinerpg_extras/wiki/All-Seeing-Eye)
 * Arthritis
 * Corrupting
 * Divine Intervention
