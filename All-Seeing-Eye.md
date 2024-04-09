@@ -1,0 +1,1 @@
+This Modifier will give you a chance to add glowing to your target, allowing you to see them wherever they go.
